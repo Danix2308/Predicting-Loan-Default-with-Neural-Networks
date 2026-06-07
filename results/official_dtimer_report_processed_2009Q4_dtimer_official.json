@@ -1,0 +1,134 @@
+{
+  "source_subdir": "processed_2009Q4_connectors",
+  "output_subdir": "processed_2009Q4_dtimer_official",
+  "vintage": "2009Q4",
+  "area_key": "area_zip3",
+  "company_key": "company_servicer_msa",
+  "selection": "d_timer official-code reconstruction; density-biased node selection to match Appendix A training class counts",
+  "train_cutoff": "d_timer >= 53",
+  "test_cutoff": "d_timer >= 59",
+  "random_state": 7,
+  "rows": {
+    "originations": 156588,
+    "window_panel": 1960910,
+    "snapshot_panel": 11765460
+  },
+  "window_counts": [
+    {
+      "window_id": "test_01",
+      "count": 96490,
+      "sum": 4824,
+      "mean": 0.04999481811586693
+    },
+    {
+      "window_id": "train_01",
+      "count": 148520,
+      "sum": 7426,
+      "mean": 0.05
+    },
+    {
+      "window_id": "train_02",
+      "count": 148520,
+      "sum": 7426,
+      "mean": 0.05
+    },
+    {
+      "window_id": "train_03",
+      "count": 148520,
+      "sum": 7426,
+      "mean": 0.05
+    },
+    {
+      "window_id": "train_04",
+      "count": 148520,
+      "sum": 7426,
+      "mean": 0.05
+    },
+    {
+      "window_id": "train_05",
+      "count": 148520,
+      "sum": 7426,
+      "mean": 0.05
+    },
+    {
+      "window_id": "train_06",
+      "count": 148520,
+      "sum": 7426,
+      "mean": 0.05
+    },
+    {
+      "window_id": "train_07",
+      "count": 148520,
+      "sum": 7426,
+      "mean": 0.05
+    },
+    {
+      "window_id": "train_08",
+      "count": 148520,
+      "sum": 7426,
+      "mean": 0.05
+    },
+    {
+      "window_id": "train_09",
+      "count": 148520,
+      "sum": 7426,
+      "mean": 0.05
+    },
+    {
+      "window_id": "train_10",
+      "count": 148520,
+      "sum": 7426,
+      "mean": 0.05
+    },
+    {
+      "window_id": "train_11",
+      "count": 148520,
+      "sum": 7426,
+      "mean": 0.05
+    },
+    {
+      "window_id": "train_12",
+      "count": 148520,
+      "sum": 7426,
+      "mean": 0.05
+    },
+    {
+      "window_id": "train_13",
+      "count": 82180,
+      "sum": 4109,
+      "mean": 0.05
+    }
+  ],
+  "graph_counts": [
+    {
+      "window_id": "train_01",
+      "split": "train",
+      "nodes": 148520,
+      "defaults": 7426,
+      "default_rate": 0.05,
+      "area_edges_no_dropout": 63736898,
+      "company_edges_no_dropout": 351685870,
+      "double_edges_no_dropout": 415719808
+    },
+    {
+      "window_id": "train_13",
+      "split": "validation",
+      "nodes": 82180,
+      "defaults": 4109,
+      "default_rate": 0.05,
+      "area_edges_no_dropout": 18444452,
+      "company_edges_no_dropout": 97705602,
+      "double_edges_no_dropout": 116314414
+    },
+    {
+      "window_id": "test_01",
+      "split": "test",
+      "nodes": 96490,
+      "defaults": 4824,
+      "default_rate": 0.04999481811586693,
+      "area_edges_no_dropout": 24529848,
+      "company_edges_no_dropout": 139584454,
+      "double_edges_no_dropout": 164307282
+    }
+  ]
+}

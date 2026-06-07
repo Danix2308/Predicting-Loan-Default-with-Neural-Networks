@@ -1,0 +1,21 @@
+{
+  "features": [
+    "fico",
+    "if_fthb",
+    "mi_pct",
+    "cnt_units",
+    "if_prim_res",
+    "dti",
+    "ltv",
+    "if_corr",
+    "if_sf",
+    "if_purc",
+    "cnt_borr",
+    "if_sc",
+    "current_upb_mean",
+    "if_delq_sts_max",
+    "mths_remng_mean",
+    "current_int_rt_mean"
+  ],
+  "winsorization": "1st/99th percentiles fitted on train only"
+}

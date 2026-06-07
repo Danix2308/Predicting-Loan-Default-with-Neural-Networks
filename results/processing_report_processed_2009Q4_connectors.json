@@ -1,0 +1,18 @@
+{
+  "processed_subdir": "processed_2009Q4_connectors",
+  "vintages": [
+    "2009Q4"
+  ],
+  "sample_loans": 0,
+  "originations_rows": 158838,
+  "performance_rows_201201_201412": 5717614,
+  "window_panel_rows": 2223732,
+  "window_panel_rows_by_split": {
+    "test": 158838,
+    "train": 2064894
+  },
+  "default_rate_by_split": {
+    "test": 0.014958637101952933,
+    "train": 0.011988508853238955
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "source": "processed_table2_2009Q1_zip3_servicermsa",
+  "output": "processed_table2_2009Q1_te_gnn",
+  "global_train_default_rate": 0.01716836893244111,
+  "alpha": 200.0,
+  "features": [
+    {
+      "feature": "te_area_zip3",
+      "source_column": "area_zip3",
+      "groups": 888,
+      "min": 0.001098775611676231,
+      "max": 0.09572575473557382
+    },
+    {
+      "feature": "te_company_servicer_msa",
+      "source_column": "company_servicer_msa",
+      "groups": 3478,
+      "min": 0.0009591267560022966,
+      "max": 0.137867453091306
+    },
+    {
+      "feature": "te_provider",
+      "source_column": "provider",
+      "groups": 14,
+      "min": 0.009363165188643238,
+      "max": 0.030986878009062878
+    },
+    {
+      "feature": "te_servicer_provider",
+      "source_column": "servicer_provider",
+      "groups": 12,
+      "min": 0.003616156991014279,
+      "max": 0.02937006412090256
+    },
+    {
+      "feature": "te_company_seller_zip2",
+      "source_column": "company_seller_zip2",
+      "groups": 1303,
+      "min": 0.0005615165636121377,
+      "max": 0.1417534634540003
+    },
+    {
+      "feature": "te_company_servicer_zip2",
+      "source_column": "company_servicer_zip2",
+      "groups": 1063,
+      "min": 0.0005521263525467473,
+      "max": 0.10912404960806811
+    }
+  ]
+}

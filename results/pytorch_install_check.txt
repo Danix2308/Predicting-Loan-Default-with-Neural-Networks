@@ -1,0 +1,29 @@
+PyTorch installation check
+Generated: 2026-06-03
+
+Environment:
+- Path: .venv-torch
+- Python: 3.10
+- Activation: .\.venv-torch\Scripts\Activate.ps1
+
+Installed packages:
+- torch 2.7.1+cu126
+- torchvision 0.22.1+cu126
+- torchaudio 2.7.1+cu126
+- torch-geometric 2.7.0
+- pandas 2.3.3
+- scikit-learn 1.7.2
+- numpy 2.2.6
+
+CUDA check:
+- torch.cuda.is_available(): True
+- CUDA runtime: 12.6
+- GPU: NVIDIA GeForce GTX 1060 6GB
+- CUDA tensor operation: passed
+- PyTorch Geometric GATConv CUDA forward pass: passed
+
+Important note:
+The newer torch 2.11.0+cu128 wheel was tried first, but it did not support the GTX 1060 compute capability sm_61. The environment was replaced with torch 2.7.1+cu126, which works on this GPU.
+
+Capacity note:
+This enables local small GPU experiments. It does not make the full paper-scale dynamic multilayer GNN fit in 6GB VRAM.

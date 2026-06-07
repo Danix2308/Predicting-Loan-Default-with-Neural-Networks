@@ -1,0 +1,40 @@
+processed_subdir,check,paper_or_expected,local,matches,notes
+raw,raw_file_originations_data.zip,928058962,928058962,True,Freddie Mac SFLL ZIP file present with expected recorded byte size.
+raw,raw_file_performance_2005_2009.zip,6072616417,6072616417,True,Freddie Mac SFLL ZIP file present with expected recorded byte size.
+raw,raw_file_performance_2010_2014.zip,7951051304,7951051304,True,Freddie Mac SFLL ZIP file present with expected recorded byte size.
+processed_500k_2009_2010,vintages,"2009Q1,2009Q2,2009Q3,2009Q4,2010Q1,2010Q2,2010Q3,2010Q4","2009Q1,2009Q2,2009Q3,2009Q4,2010Q1,2010Q2,2010Q3,2010Q4",True,Paper says loans originated in 2009 and 2010.
+processed_500k_2009_2010,paper_static_features_present,"fico,if_fthb,mi_pct,cnt_units,if_prim_res,dti,ltv,if_corr,if_sf,if_purc,cnt_borr,if_sc","fico,if_fthb,mi_pct,cnt_units,if_prim_res,dti,ltv,if_corr,if_sf,if_purc,cnt_borr,if_sc",True,Application-time features from Table 1.
+processed_500k_2009_2010,paper_behavior_features_present,"current_upb,if_delq_sts,mths_remng,current_int_rt","current_upb,if_delq_sts,mths_remng,current_int_rt",True,Monthly behavior features from Table 1 used in snapshots.
+processed_500k_2009_2010,timeline_train_windows,13 rolling 6-month windows Jan 2012-Jun 2013,"['train_01', 'train_02', 'train_03', 'train_04', 'train_05', 'train_06', 'train_07', 'train_08', 'train_09', 'train_10', 'train_11', 'train_12', 'train_13']",True,"Validation is treated locally as one held-out train window, not a separate paper-proven split."
+processed_500k_2009_2010,test_window,Jul 2013-Dec 2013,test_01,True,test_01 starts at 201307 and contains six snapshots.
+processed_500k_2009_2010,table2_training_nodes_train_01,148520,362636,False,Compares loan-node count to paper Table 2 single-layer node count.
+processed_500k_2009_2010,table2_validation_nodes_train_13,82180,262583,False,Compares loan-node count to paper Table 2 single-layer node count.
+processed_500k_2009_2010,table2_test_nodes_test_01,96490,236765,False,Compares loan-node count to paper Table 2 single-layer node count.
+processed_500k_2009_2010,default_rate_by_split,not disclosed in excerpt,"{""test"": {""sum"": 3717, ""mean"": 0.01569911093278145}, ""train"": {""sum"": 54539, ""mean"": 0.013463996233764342}}",,Label is local one-year-ahead 90+ delinquency or terminal default-code flag.
+processed_2009Q1_connectors,vintages,"2009Q1,2009Q2,2009Q3,2009Q4,2010Q1,2010Q2,2010Q3,2010Q4",2009Q1,False,Paper says loans originated in 2009 and 2010.
+processed_2009Q1_connectors,paper_static_features_present,"fico,if_fthb,mi_pct,cnt_units,if_prim_res,dti,ltv,if_corr,if_sf,if_purc,cnt_borr,if_sc","fico,if_fthb,mi_pct,cnt_units,if_prim_res,dti,ltv,if_corr,if_sf,if_purc,cnt_borr,if_sc",True,Application-time features from Table 1.
+processed_2009Q1_connectors,paper_behavior_features_present,"current_upb,if_delq_sts,mths_remng,current_int_rt","current_upb,if_delq_sts,mths_remng,current_int_rt",True,Monthly behavior features from Table 1 used in snapshots.
+processed_2009Q1_connectors,timeline_train_windows,13 rolling 6-month windows Jan 2012-Jun 2013,"['train_01', 'train_02', 'train_03', 'train_04', 'train_05', 'train_06', 'train_07', 'train_08', 'train_09', 'train_10', 'train_11', 'train_12', 'train_13']",True,"Validation is treated locally as one held-out train window, not a separate paper-proven split."
+processed_2009Q1_connectors,test_window,Jul 2013-Dec 2013,test_01,True,test_01 starts at 201307 and contains six snapshots.
+processed_2009Q1_connectors,table2_training_nodes_train_01,148520,155279,False,Compares loan-node count to paper Table 2 single-layer node count.
+processed_2009Q1_connectors,table2_validation_nodes_train_13,82180,155276,False,Compares loan-node count to paper Table 2 single-layer node count.
+processed_2009Q1_connectors,table2_test_nodes_test_01,96490,155278,False,Compares loan-node count to paper Table 2 single-layer node count.
+processed_2009Q1_connectors,default_rate_by_split,not disclosed in excerpt,"{""test"": {""sum"": 3113, ""mean"": 0.02004791406380814}, ""train"": {""sum"": 34702, ""mean"": 0.01719098629952403}}",,Label is local one-year-ahead 90+ delinquency or terminal default-code flag.
+processed_2009Q1_official,vintages,"2009Q1,2009Q2,2009Q3,2009Q4,2010Q1,2010Q2,2010Q3,2010Q4",2009Q1,False,Paper says loans originated in 2009 and 2010.
+processed_2009Q1_official,paper_static_features_present,"fico,if_fthb,mi_pct,cnt_units,if_prim_res,dti,ltv,if_corr,if_sf,if_purc,cnt_borr,if_sc","fico,if_fthb,mi_pct,cnt_units,if_prim_res,dti,ltv,if_corr,if_sf,if_purc,cnt_borr,if_sc",True,Application-time features from Table 1.
+processed_2009Q1_official,paper_behavior_features_present,"current_upb,if_delq_sts,mths_remng,current_int_rt","current_upb,if_delq_sts,mths_remng,current_int_rt",True,Monthly behavior features from Table 1 used in snapshots.
+processed_2009Q1_official,timeline_train_windows,13 rolling 6-month windows Jan 2012-Jun 2013,"['train_01', 'train_02', 'train_03', 'train_04', 'train_05', 'train_06', 'train_07', 'train_08', 'train_09', 'train_10', 'train_11', 'train_12', 'train_13']",True,"Validation is treated locally as one held-out train window, not a separate paper-proven split."
+processed_2009Q1_official,test_window,Jul 2013-Dec 2013,test_01,True,test_01 starts at 201307 and contains six snapshots.
+processed_2009Q1_official,table2_training_nodes_train_01,148520,155279,False,Compares loan-node count to paper Table 2 single-layer node count.
+processed_2009Q1_official,table2_validation_nodes_train_13,82180,155276,False,Compares loan-node count to paper Table 2 single-layer node count.
+processed_2009Q1_official,table2_test_nodes_test_01,96490,155278,False,Compares loan-node count to paper Table 2 single-layer node count.
+processed_2009Q1_official,default_rate_by_split,not disclosed in excerpt,"{""test"": {""sum"": 3112, ""mean"": 0.020041474001468332}, ""train"": {""sum"": 34701, ""mean"": 0.0171904909106041}}",,Label is local one-year-ahead 90+ delinquency or terminal default-code flag.
+processed_2009Q4_connectors,vintages,"2009Q1,2009Q2,2009Q3,2009Q4,2010Q1,2010Q2,2010Q3,2010Q4",2009Q4,False,Paper says loans originated in 2009 and 2010.
+processed_2009Q4_connectors,paper_static_features_present,"fico,if_fthb,mi_pct,cnt_units,if_prim_res,dti,ltv,if_corr,if_sf,if_purc,cnt_borr,if_sc","fico,if_fthb,mi_pct,cnt_units,if_prim_res,dti,ltv,if_corr,if_sf,if_purc,cnt_borr,if_sc",True,Application-time features from Table 1.
+processed_2009Q4_connectors,paper_behavior_features_present,"current_upb,if_delq_sts,mths_remng,current_int_rt","current_upb,if_delq_sts,mths_remng,current_int_rt",True,Monthly behavior features from Table 1 used in snapshots.
+processed_2009Q4_connectors,timeline_train_windows,13 rolling 6-month windows Jan 2012-Jun 2013,"['train_01', 'train_02', 'train_03', 'train_04', 'train_05', 'train_06', 'train_07', 'train_08', 'train_09', 'train_10', 'train_11', 'train_12', 'train_13']",True,"Validation is treated locally as one held-out train window, not a separate paper-proven split."
+processed_2009Q4_connectors,test_window,Jul 2013-Dec 2013,test_01,True,test_01 starts at 201307 and contains six snapshots.
+processed_2009Q4_connectors,table2_training_nodes_train_01,148520,158838,False,Compares loan-node count to paper Table 2 single-layer node count.
+processed_2009Q4_connectors,table2_validation_nodes_train_13,82180,158838,False,Compares loan-node count to paper Table 2 single-layer node count.
+processed_2009Q4_connectors,table2_test_nodes_test_01,96490,158838,False,Compares loan-node count to paper Table 2 single-layer node count.
+processed_2009Q4_connectors,default_rate_by_split,not disclosed in excerpt,"{""test"": {""sum"": 2376, ""mean"": 0.014958637101952933}, ""train"": {""sum"": 24755, ""mean"": 0.011988508853238955}}",,Label is local one-year-ahead 90+ delinquency or terminal default-code flag.

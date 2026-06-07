@@ -1,0 +1,25 @@
+{
+  "processed_subdir": "processed_500k_2009_2010",
+  "vintages": [
+    "2009Q1",
+    "2009Q2",
+    "2009Q3",
+    "2009Q4",
+    "2010Q1",
+    "2010Q2",
+    "2010Q3",
+    "2010Q4"
+  ],
+  "sample_loans": 500000,
+  "originations_rows": 500000,
+  "performance_rows_201201_201412": 10106250,
+  "window_panel_rows": 4287494,
+  "window_panel_rows_by_split": {
+    "test": 236765,
+    "train": 4050729
+  },
+  "default_rate_by_split": {
+    "test": 0.01569911093278145,
+    "train": 0.013463996233764342
+  }
+}

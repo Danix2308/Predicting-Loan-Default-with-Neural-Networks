@@ -1,0 +1,4 @@
+file,path,exists,bytes,expected_bytes,size_matches
+originations_data.zip,C:\Users\Daniel\Downloads\test - For research and project building automatisation\project\side_work\dymgnn_freddie_replication\data\raw\originations_data.zip,True,928058962,928058962,True
+performance_2005_2009.zip,C:\Users\Daniel\Downloads\test - For research and project building automatisation\project\side_work\dymgnn_freddie_replication\data\raw\performance_2005_2009.zip,True,6072616417,6072616417,True
+performance_2010_2014.zip,C:\Users\Daniel\Downloads\test - For research and project building automatisation\project\side_work\dymgnn_freddie_replication\data\raw\performance_2010_2014.zip,True,7951051304,7951051304,True

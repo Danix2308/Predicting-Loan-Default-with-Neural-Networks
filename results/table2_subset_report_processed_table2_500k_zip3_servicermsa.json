@@ -1,0 +1,39 @@
+{
+  "source_subdir": "processed_500k_2009_2010",
+  "output_subdir": "processed_table2_500k_zip3_servicermsa",
+  "split_inference": "The public repo does not expose df_train/df_test/validation. This folder deterministically samples Table-2-sized loan sets from the source processed panel.",
+  "random_state": 7,
+  "train_validation_disjoint": true,
+  "target_counts": {
+    "train_01": 148520,
+    "validation_01": 82180,
+    "test_01": 96490
+  },
+  "actual_counts": {
+    "train_01": 148520,
+    "validation_01": 82180,
+    "test_01": 96490
+  },
+  "default_rates": [
+    {
+      "window_id": "test_01",
+      "sum": 1515,
+      "mean": 0.015701108923204476
+    },
+    {
+      "window_id": "train_01",
+      "sum": 1827,
+      "mean": 0.012301373552383517
+    },
+    {
+      "window_id": "validation_01",
+      "sum": 1239,
+      "mean": 0.015076660988074957
+    }
+  ],
+  "loan_pool_sizes": {
+    "train_intersection": 262544,
+    "validation_window": 262583,
+    "test_window": 236765
+  }
+}

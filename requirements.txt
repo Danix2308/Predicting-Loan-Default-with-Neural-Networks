@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+scipy
+
+# Optional for closer replication of the paper baselines:
+# xgboost
+
+# Optional for the full DYMGNN/GAT-LSTM-ATT replication on a Python 3.10/3.11 GPU environment:
+# torch
+# torch-geometric

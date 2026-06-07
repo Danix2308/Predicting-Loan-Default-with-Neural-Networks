@@ -1,0 +1,40 @@
+{
+  "sample_loans": 500000,
+  "raw_files": [
+    {
+      "file": "originations_data.zip",
+      "path": "C:\\Users\\Daniel\\Downloads\\test - For research and project building automatisation\\project\\side_work\\dymgnn_freddie_replication\\data\\raw\\originations_data.zip",
+      "exists": true,
+      "bytes": 928058962,
+      "expected_bytes": 928058962,
+      "size_matches": true
+    },
+    {
+      "file": "performance_2005_2009.zip",
+      "path": "C:\\Users\\Daniel\\Downloads\\test - For research and project building automatisation\\project\\side_work\\dymgnn_freddie_replication\\data\\raw\\performance_2005_2009.zip",
+      "exists": true,
+      "bytes": 6072616417,
+      "expected_bytes": 6072616417,
+      "size_matches": true
+    },
+    {
+      "file": "performance_2010_2014.zip",
+      "path": "C:\\Users\\Daniel\\Downloads\\test - For research and project building automatisation\\project\\side_work\\dymgnn_freddie_replication\\data\\raw\\performance_2010_2014.zip",
+      "exists": true,
+      "bytes": 7951051304,
+      "expected_bytes": 7951051304,
+      "size_matches": true
+    }
+  ],
+  "originations_rows": 500000,
+  "performance_rows_201201_201412": 10106250,
+  "window_panel_rows": 4287494,
+  "window_panel_rows_by_split": {
+    "test": 236765,
+    "train": 4050729
+  },
+  "default_rate_by_split": {
+    "test": 0.01569911093278145,
+    "train": 0.013463996233764342
+  }
+}

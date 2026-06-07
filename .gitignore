@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local environments
+.venv/
+.venv-torch/
+env/
+venv/
+
+# Raw and processed data are too large / data-license sensitive for Git.
+data/raw/
+data/processed*/
+data/**/*.csv
+data/**/*.parquet
+data/**/*.pkl
+data/**/*.gpickle
+data/**/*.pt
+
+# Logs and large run outputs.
+logs/
+results/**/*probabilities*.csv
+results/**/probabilities*.csv
+results/official_style*/
+results/dymgnn/
+results/figures/
+*.log
+
+# External cloned repos and paper extraction artifacts stay local.
+official_code/
+paper_notes/*_extracted.txt
+paper_notes/threshold*.txt
+paper_notes/sd_page-*.png
+paper_notes/arxiv_source_*.tar.gz
+paper_notes/arxiv_source_*/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

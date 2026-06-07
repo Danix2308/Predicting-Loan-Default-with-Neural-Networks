@@ -1,0 +1,42 @@
+[
+  {
+    "name": "all_originations",
+    "count": 3099265,
+    "defaults": 98537
+  },
+  {
+    "name": "full_age_no_outside",
+    "count": 200000,
+    "defaults": 6365
+  },
+  {
+    "name": "base_all_24_months",
+    "count": 200000,
+    "defaults": 6365
+  },
+  {
+    "name": "base_train1_present",
+    "count": 200000,
+    "defaults": 6365
+  },
+  {
+    "name": "base_train1_dtimer_ge53",
+    "count": 197043,
+    "defaults": 3408
+  },
+  {
+    "name": "base_train13_dtimer_ge53",
+    "count": 197043,
+    "defaults": 3408
+  },
+  {
+    "name": "base_test_dtimer_ge59",
+    "count": 196254,
+    "defaults": 2619
+  },
+  {
+    "name": "base_test_present",
+    "count": 200000,
+    "defaults": 6365
+  }
+]
